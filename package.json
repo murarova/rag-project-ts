@@ -1,0 +1,37 @@
+{
+  "name": "rag-project-ts",
+  "version": "1.0.0",
+  "description": "RAG Pipeline in TypeScript",
+  "main": "dist/ragPipeline.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/ragPipeline.ts",
+    "dev": "tsx src/ragPipeline.ts"
+  },
+  "keywords": [
+    "rag",
+    "typescript",
+    "langchain",
+    "chromadb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/community": "^0.3.0",
+    "@langchain/core": "^0.3.0",
+    "@langchain/google-genai": "^0.1.0",
+    "dotenv": "^16.4.5",
+    "faiss-node": "^0.5.1",
+    "fs-extra": "^11.3.3",
+    "openai": "^4.104.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.11.0",
+    "@types/pdf-parse": "^1.1.4",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
